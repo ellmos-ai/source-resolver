@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "source-resolver",
   "display_name": "source-resolver",
+  "description": "Role-based source resolution for skills: instead of hard-wiring each source, a skill asks for a role (e.g. \"decisions.ledger\") and learns where it comes from for this user and system right now.",
+  "description_i18n": {"de": "Rollenbasierte Quellenauflösung für Skills: statt jede Informationsquelle fest zu verdrahten, fragt ein Skill nach einer Rolle (z. B. \"decisions.ledger\") und erfährt, woher sie für diesen Nutzer und dieses System gerade kommt.", "en": "Role-based source resolution for skills: instead of hard-wiring each source, a skill asks for a role (e.g. \"decisions.ledger\") and learns where it comes from for this user and system right now."},
   "category": "control",
   "kind": "library",
   "version": "0.1.4",
