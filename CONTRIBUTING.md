@@ -12,7 +12,7 @@ Vielen Dank für Ihr Interesse, zu `source-resolver` beizutragen!
 
 ### Pull-Request-Workflow
 
-1. Forken Sie das Repository `ellmos-ai/source-resolver`.
+1. Forken Sie das Repository `open201miles/source-resolver`.
 2. Erstellen Sie einen fokussierten Feature-Branch:
    ```bash
    git checkout -b feature/mein-beitrag
@@ -50,7 +50,7 @@ Thank you for your interest in contributing to `source-resolver`!
 
 ### Pull Request Workflow
 
-1. Fork the `ellmos-ai/source-resolver` repository.
+1. Fork the `open201miles/source-resolver` repository.
 2. Create a focused topic branch:
    ```bash
    git checkout -b feature/my-contribution

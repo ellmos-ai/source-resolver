@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/ellmos-ai/source-resolver/schemas/user-source-config.schema.json",
+  "$id": "https://github.com/open201miles/source-resolver/schemas/user-source-config.schema.json",
   "title": "source-resolver Stufe-0 Nutzerkonfiguration",
   "description": "Speicherformat von ~/.source-resolver/config.json. Jede Rolle hier ist per Definition Stufe 0 -- massgeblich, ueberschreibt jedes eigene Modul.",
   "type": "object",

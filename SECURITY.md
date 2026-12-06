@@ -39,7 +39,7 @@
 
 If you identify a potential security issue or vulnerability in `source-resolver`, please report it privately:
 
-1. **GitHub Security Advisory (Preferred):** Open a private security advisory at [ellmos-ai/source-resolver Security Advisories](https://github.com/ellmos-ai/source-resolver/security/advisories).
+1. **GitHub Security Advisory (Preferred):** Open a private security advisory at [open201miles/source-resolver Security Advisories](https://github.com/open201miles/source-resolver/security/advisories).
 2. **Email Contacts:** Send detailed technical findings to `security@open-bricks.org` and `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Service Level Agreement (SLA):**
@@ -80,7 +80,7 @@ Please do not disclose security issues through public GitHub issues or public pu
 
 Sollten Sie eine Sicherheitslücke oder Unregelmäßigkeit in `source-resolver` feststellen, melden Sie diese bitte vertraulich:
 
-1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie ein vertrauliches Security Advisory unter [ellmos-ai/source-resolver Security Advisories](https://github.com/ellmos-ai/source-resolver/security/advisories).
+1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie ein vertrauliches Security Advisory unter [open201miles/source-resolver Security Advisories](https://github.com/open201miles/source-resolver/security/advisories).
 2. **E-Mail-Kontakt:** Senden Sie den Befund an `security@open-bricks.org` und `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Service Level Agreement (SLA):**
