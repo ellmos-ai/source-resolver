@@ -41,7 +41,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/source-resolver"
+    "repository": "https://github.com/open201miles/source-resolver"
   },
   "adapters": [
     {
